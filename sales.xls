@@ -1,0 +1,9 @@
+Region,Product,Sales
+North,Book,200
+South,Pen,150
+East,Book,120
+West,Pen,300
+North,Pen,180
+East,Book,130
+South,Book,90
+West,Pen,210
